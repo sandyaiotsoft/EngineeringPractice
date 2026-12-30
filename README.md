@@ -31,4 +31,7 @@ EngineeringPractice 收录数据库选型、数据迁移、系统集成与信创
 - [2026 年 3 月 30 日 · 高可用、同步与开发工具](./2026-03-30/) 收录 Clusterware、数据同步和日常管理工具的实践。
 - [金仓文档中心](https://help.kingbase.com.cn/) · [金仓社区](https://bbs.kingbase.com.cn/)
 
+|   | [DataZone 技术博客](https://techai.top) |
+| - | ----------------------------------- |
+
 文章中的性能结果、兼容范围与费用示例取决于产品版本、软硬件环境和业务负载。比较 KingbaseES、达梦、OceanBase 或 GaussDB 时，建议使用同一套数据与验收条件复测。欢迎通过 Issue 补充版本信息、复现步骤和修正建议。
